@@ -1,0 +1,125 @@
+# Architecture Overview – Now Assist for Security Incident Response (SIR)
+
+## Objective
+Enable AI-assisted capabilities within ServiceNow Security Incident Response (SIR) to improve analyst efficiency, reduce response time, and standardize decision-making.
+
+---
+
+## High-Level Architecture
+
+```
+User (Security Analyst)
+        │
+        ▼
+SIR Workspace (UI Layer)
+        │
+        ▼
+UI Actions / Client Scripts
+        │
+        ▼
+Now Assist (GenAI Engine)
+        │
+        ▼
+Flow Designer / Server-side Logic
+        │
+        ▼
+Security Incident [sn_si_incident]
+        │
+        ▼
+System Properties / Config Layer
+```
+
+---
+
+## Core Components
+
+### 1. SIR Workspace (Presentation Layer)
+- Entry point for analysts
+- Displays incidents and AI-generated outputs
+- Integrated with Now Assist UI elements
+
+---
+
+### 2. UI Actions / Client Layer
+- Triggers AI features (e.g., "Generate Summary", "Suggest Resolution")
+- Sends contextual data to backend
+
+---
+
+### 3. Now Assist (AI Layer)
+- Processes incident data
+- Generates:
+  - Summaries
+  - Recommendations
+  - Contextual insights
+
+---
+
+### 4. Flow Designer (Orchestration Layer)
+- Automates backend processing
+- Handles:
+  - Data preparation
+  - AI invocation
+  - Response handling
+
+---
+
+### 5. Data Layer
+- Primary Table: `sn_si_incident`
+- Stores:
+  - Incident details
+  - AI-generated outputs (optional storage)
+
+---
+
+### 6. Configuration Layer
+- System Properties:
+  - Enable/disable AI features
+  - Control behavior and thresholds
+
+---
+
+## Data Flow
+
+1. Analyst opens Security Incident
+2. Clicks AI-enabled UI action
+3. Context data sent to backend
+4. Flow Designer processes request
+5. Now Assist generates output
+6. Response displayed in workspace
+
+---
+
+## Security Considerations
+
+- Role-based access control (RBAC)
+- Restrict AI actions to authorized roles
+- Ensure sensitive data is handled securely
+- Maintain audit logs for AI interactions
+
+---
+
+## Scalability Considerations
+
+- Modular update sets for flexibility
+- Config-driven feature toggles
+- Extensible flows for future enhancements
+
+---
+
+## Extensibility
+
+Future integrations may include:
+- Threat Intelligence platforms
+- SOAR tools
+- Custom AI prompt tuning
+- Automated remediation workflows
+
+---
+
+## Design Principles
+
+- Low-code / no-code extensibility
+- Separation of concerns
+- Configurable and reusable components
+- Minimal impact on core platform

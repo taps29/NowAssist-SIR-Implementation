@@ -1,0 +1,159 @@
+# Setup Guide – Now Assist for Security Incident Response (SIR)
+
+## Prerequisites
+
+Ensure the following before setup:
+
+- ServiceNow instance with:
+  - Security Incident Response (SIR) plugin activated
+  - Now Assist / GenAI capabilities enabled
+- Admin or developer role access
+- Update set import permissions
+
+---
+
+## Installation Steps
+
+### Step 1: Import Update Sets
+
+Navigate to:
+```
+System Update Sets → Retrieved Update Sets → Import Update Set from XML
+```
+
+Import in the following order:
+
+1. `nowassist-sir-core.xml`
+2. `nowassist-sir-config.xml`
+
+---
+
+### Step 2: Commit Update Sets
+
+- Preview each update set
+- Resolve any conflicts (if present)
+- Click **Commit Update Set**
+
+---
+
+### Step 3: Verify Module Availability
+
+Check:
+- Security Incident module is accessible
+- Workspace loads correctly
+
+Navigation:
+```
+Security Incident → Incidents
+```
+
+---
+
+### Step 4: Validate UI Actions
+
+Open any incident record and verify:
+
+- AI-related buttons/actions are visible
+  - Example:
+    - Generate Summary
+    - Suggest Resolution
+
+---
+
+### Step 5: Configure System Properties
+
+Navigate to:
+```
+System Properties → All Properties
+```
+
+Look for properties related to:
+- Now Assist enablement
+- Feature toggles
+
+Adjust values as needed.
+
+---
+
+### Step 6: Test Functionality
+
+1. Open an existing Security Incident
+2. Trigger AI action
+3. Validate:
+   - Summary generation
+   - Recommendations
+   - No errors in execution
+
+---
+
+## Validation Checklist
+
+| Check | Status |
+|------|--------|
+| Update sets imported | ☐ |
+| Update sets committed | ☐ |
+| SIR module accessible | ☐ |
+| UI actions visible | ☐ |
+| AI outputs generated | ☐ |
+| No console/server errors | ☐ |
+
+---
+
+## Troubleshooting
+
+### Issue: UI actions not visible
+- Verify roles assigned
+- Check UI Action conditions
+
+---
+
+### Issue: AI not generating output
+- Ensure Now Assist is enabled
+- Verify system properties
+- Check logs:
+```
+System Logs → All
+```
+
+---
+
+### Issue: Flow not triggering
+- Verify Flow Designer is active
+- Check execution logs:
+```
+Flow Designer → Executions
+```
+
+---
+
+## Best Practices
+
+- Always test in sub-production instance first
+- Use version-controlled update sets
+- Document any custom changes
+- Maintain rollback plan
+
+---
+
+## Rollback Strategy
+
+- Revert update set (if needed)
+- Restore from backup
+- Disable system properties
+
+---
+
+## Post-Deployment Recommendations
+
+- Monitor performance and logs
+- Train users on AI-assisted workflows
+- Collect feedback for improvements
+
+---
+
+## Support
+
+For issues:
+- Check ServiceNow documentation
+- Review system logs
+- Validate configuration and permissions

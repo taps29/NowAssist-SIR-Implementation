@@ -1,0 +1,1509 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-04-02 07:13:53">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>SIR</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>4d51063c598443107f44d433292b886d</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:51</sys_created_on>
+<sys_id>32ba02f859c443107f44d433292b88b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:51</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_09364af059c443107f44d433292b88ad</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>write</operation><rca_type>real_rca</rca_type><source>bcc9339f7720111017eea5ba4f5a99c3</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_ui_action</source_table><source_type>1</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:54:05</sys_created_on><sys_id>09364af059c443107f44d433292b88ad</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_09364af059c443107f44d433292b88ad</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:54:05</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-2109740491</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>03ba02f859c443107f44d433292b88bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf877150000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>4d364af094c44310d2ed7778cc886bae</update_guid>
+<update_guid_history>4d364af094c44310d2ed7778cc886bae:-2109740491</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_c2058eb059c443107f44d433292b88ef</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>dd111693c7f301102450ed6c95c26065</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:48:57</sys_created_on><sys_id>c2058eb059c443107f44d433292b88ef</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_c2058eb059c443107f44d433292b88ef</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:48:57</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>240841903</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>03ba0e3c59c443107f44d433292b883e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf3c66c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>46058eb03ec4431054c27ba4e9a3b0f0</update_guid>
+<update_guid_history>46058eb03ec4431054c27ba4e9a3b0f0:240841903</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</application>
+<category>customer</category>
+<comments/>
+<name>sys_gen_ai_skill_applicability_1f8b8fc377024210c14231440c5a9990</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_gen_ai_skill_applicability"&gt;&lt;sys_gen_ai_skill_applicability action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition/&gt;&lt;condition_mode&gt;simple&lt;/condition_mode&gt;&lt;condition_script&gt;&lt;![CDATA[(function executeCondition(/* glide record */ current) {   
+	// customize condition logic here, return true or false   
+	return false;
+})(current);]]&gt;&lt;/condition_script&gt;&lt;roles&gt;sn_si.analyst,sn_si.manager&lt;/roles&gt;&lt;skill_id display_value="Summarize a record"&gt;2fa9662a1bb83110f9ddb888cc4bcbab&lt;/skill_id&gt;&lt;sys_class_name&gt;sys_gen_ai_skill_applicability&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2024-05-13 13:04:21&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;1f8b8fc377024210c14231440c5a9990&lt;/sys_id&gt;&lt;sys_mod_count&gt;18&lt;/sys_mod_count&gt;&lt;sys_name&gt;2fa9662a1bb83110f9ddb888cc4bcbab&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Now Assist for Security Incident Response (SIR)" source="sn_sec_gen_ai"&gt;45d99819ce6902101482862f40b29077&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Now Assist for Security Incident Response (SIR)"&gt;45d99819ce6902101482862f40b29077&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_gen_ai_skill_applicability_1f8b8fc377024210c14231440c5a9990&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:46:51&lt;/sys_updated_on&gt;&lt;/sys_gen_ai_skill_applicability&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1018293156</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>07ba02f859c443107f44d433292b88ba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf1db0c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>2fa9662a1bb83110f9ddb888cc4bcbab</target_name>
+<type>Generative AI Skill Applicability</type>
+<update_domain>global</update_domain>
+<update_guid>538402b003c44310196c7af99c92d509</update_guid>
+<update_guid_history>538402b003c44310196c7af99c92d509:-1018293156,5f8402b08ac44310ee71e55af7d0f507:-968434245</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_9d73c6fc598443107f44d433292b888a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>c4cace15fb6c52101e71f67465efdc45</source><source_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:05</sys_created_on><sys_id>9d73c6fc598443107f44d433292b888a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1923d9ddd1d22110f877c76675ff5b9d</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_9d73c6fc598443107f44d433292b888a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:05</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-814080543</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>07ba0e3c59c443107f44d433292b883d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced7d030000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>1923d9ddd1d22110f877c76675ff5b9d</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>2173c6fc2d844310a2d556fc447a858e</update_guid>
+<update_guid_history>2173c6fc2d844310a2d556fc447a858e:-814080543</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_6aa38abc598443107f44d433292b8844</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="6aa38abc598443107f44d433292b8844" sys_domain="global" table="var__m_sn_nowassist_skill_config_var_38372887436882106b5f90cfd7b8f25d" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>fields</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:59</sys_created_on><sys_id>22a3c23059c443107f44d433292b88ca</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="var__m_sn_nowassist_skill_config_var_38372887436882106b5f90cfd7b8f25d" sys_domain="global" view="Default view">6aa38abc598443107f44d433292b8844</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>var__m_sn_nowassist_skill_config_var_38372887436882106b5f90cfd7b8f25d</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:59</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6aa38abc598443107f44d433292b8844</sys_id><sys_mod_count>0</sys_mod_count><sys_name>var__m_sn_nowassist_skill_config_var_38372887436882106b5f90cfd7b8f25d</sys_name><sys_overrides/><sys_package display_value="Group-Action Framework" source="sn_gaf">22c4d798738229d03fcae3m24ff6aj3d</sys_package><sys_policy/><sys_scope display_value="Group-Action Framework">22c4d798738229d03fcae3m24ff6aj3d</sys_scope><sys_update_name>sys_ui_section_6aa38abc598443107f44d433292b8844</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:59</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-540373236</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>07ba0e3c59c443107f44d433292b8840</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cee4e7a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table>var__m_sn_nowassist_skill_config_var_38372887436882106b5f90cfd7b8f25d</table>
+<target_name/>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>aea3c230acc44310778c182d7fbc71cb</update_guid>
+<update_guid_history>aea3c230acc44310778c182d7fbc71cb:-540373236,a6a3c230b9c44310447d2e23b6a094c9:-1625590085</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sn_nowassist_skill_config_status_7fc2cabc598443107f44d433292b88fa</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config_status"><sn_nowassist_skill_config_status action="INSERT_OR_UPDATE"><active>true</active><in_mobile_active>false</in_mobile_active><in_mobile_roles/><in_product_active>true</in_product_active><in_product_roles/><skill_config display_value="Navigation">3bd063b2c3aac210f322c87af040ddbd</skill_config><sys_class_name>sn_nowassist_skill_config_status</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:39:14</sys_created_on><sys_domain>global</sys_domain><sys_id>7fc2cabc598443107f44d433292b88fa</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sn_nowassist_skill_config_status_7fc2cabc598443107f44d433292b88fa</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:39:14</sys_updated_on></sn_nowassist_skill_config_status></record_update>]]></payload>
+<payload_hash>946439901</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>0bba02f859c443107f44d433292b88b9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ceae2170000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name/>
+<type>Now Assist Skill Config Status</type>
+<update_domain>global</update_domain>
+<update_guid>3fc2cabcd68443105cd7d9e08061d8fc</update_guid>
+<update_guid_history>3fc2cabcd68443105cd7d9e08061d8fc:946439901</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_6d738efc598443107f44d433292b88d4</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>c4cace15fb6c52101e71f67465efdc45</source><source_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:05</sys_created_on><sys_id>6d738efc598443107f44d433292b88d4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>45d99819ce6902101482862f40b29077</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_6d738efc598443107f44d433292b88d4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:05</sys_updated_on><target name="sn_si_m2m_task_affected_user" target_table="sys_db_object">6d1d4b75609e72107f440c274c592e69</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1503871936</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>0bba02f859c443107f44d433292b88bc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced7db60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>45d99819ce6902101482862f40b29077</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>6d738efc5684431016bfa5f6d4ad7bd5</update_guid>
+<update_guid_history>6d738efc5684431016bfa5f6d4ad7bd5:-1503871936</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_f7a60e7459c443107f44d433292b88be</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>execute</operation><rca_type>real_rca</rca_type><source>fe0577c653cc11103733ddeeff7b12c6</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:56:10</sys_created_on><sys_id>f7a60e7459c443107f44d433292b88be</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_f7a60e7459c443107f44d433292b88be</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:56:10</sys_updated_on><target>b2546147dfb2310068c32df36bf26385</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_script_include</target_table><target_type>2</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>1410946244</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>0bba0e3c59c443107f44d433292b883f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cfa61ab0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>3ba60e74f6c44310e02a9bc5e352d3bf</update_guid>
+<update_guid_history>3ba60e74f6c44310e02a9bc5e352d3bf:1410946244</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_37a60a3459c443107f44d433292b88cd</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>fe0577c653cc11103733ddeeff7b12c6</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:56:10</sys_created_on><sys_id>37a60a3459c443107f44d433292b88cd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_37a60a3459c443107f44d433292b88cd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:56:10</sys_updated_on><target name="sn_si_task" target_table="sys_db_object">59ec0f35609e72107f440c274c592ef0</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>526524580</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>0fba02f859c443107f44d433292b88bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cfa61780000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>f3a60a3428c4431047d80c11628fe7cf</update_guid>
+<update_guid_history>f3a60a3428c4431047d80c11628fe7cf:526524580</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_e1738efc598443107f44d433292b88d8</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>c4cace15fb6c52101e71f67465efdc45</source><source_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:05</sys_created_on><sys_id>e1738efc598443107f44d433292b88d8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>45d99819ce6902101482862f40b29077</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_e1738efc598443107f44d433292b88d8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:05</sys_updated_on><target name="sn_si_task" target_table="sys_db_object">59ec0f35609e72107f440c274c592ef0</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-971963966</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>0fba0e3c59c443107f44d433292b883e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced7e5c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>45d99819ce6902101482862f40b29077</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>e1738efc3784431045c4437b691852d9</update_guid>
+<update_guid_history>e1738efc3784431045c4437b691852d9:-971963966</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_service_plan_a2d946f859c443107f44d433292b8891</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_service_plan"><one_api_service_plan action="INSERT_OR_UPDATE"><active>true</active><input_processor/><name>___$y$t3m_bu1163r___-3b106cfcff4742102284ffffffffff52-default</name><output_processor display_value="OneExtendOutputProcessor">250bd34353111110c271ddeeff7b12da</output_processor><sys_class_name>one_api_service_plan</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 07:10:01</sys_created_on><sys_id>a2d946f859c443107f44d433292b8891</sys_id><sys_mod_count>0</sys_mod_count><sys_name>___$y$t3m_bu1163r___-3b106cfcff4742102284ffffffffff52-default</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>one_api_service_plan_a2d946f859c443107f44d433292b8891</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 07:10:01</sys_updated_on><timeout_ms>60000</timeout_ms></one_api_service_plan></record_update>]]></payload>
+<payload_hash>-1709175861</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>32ba02f859c443107f44d433292b88b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4d070d870000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>___$y$t3m_bu1163r___-3b106cfcff4742102284ffffffffff52-default</target_name>
+<type>One API Service Plan</type>
+<update_domain>global</update_domain>
+<update_guid>6ad946f8ecc44310698a6f072641fd92</update_guid>
+<update_guid_history>6ad946f8ecc44310698a6f072641fd92:-1709175861</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_feature_provider_8e640a7059c443107f44d433292b88d0</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="one_api_feature_provider"&gt;&lt;one_api_feature_provider action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;feature display_value="b943b4f6872c0210fa6ecbfc0ebb35d5"&gt;c2640a7059c443107f44d433292b88ce&lt;/feature&gt;&lt;feature_service display_value="OneExtendGenericProvider"&gt;5233278353111110c271ddeeff7b129b&lt;/feature_service&gt;&lt;feature_service_factory&gt;&lt;![CDATA[(function() { return new global.OneExtendGenericProvider(); })()]]&gt;&lt;/feature_service_factory&gt;&lt;name&gt;Record Summarization provider&lt;/name&gt;&lt;short_description&gt;Auto Generated &lt;/short_description&gt;&lt;sys_class_name&gt;one_api_feature_provider&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-02 06:46:14&lt;/sys_created_on&gt;&lt;sys_id&gt;8e640a7059c443107f44d433292b88d0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Record Summarization provider&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;one_api_feature_provider_8e640a7059c443107f44d433292b88d0&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:46:14&lt;/sys_updated_on&gt;&lt;type&gt;FDIH Subflow&lt;/type&gt;&lt;type_document display_value="Now LLM Integration"&gt;936e514a53b3b110f028ddeeff7b128c&lt;/type_document&gt;&lt;/one_api_feature_provider&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-391869693</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>36ba02f859c443107f44d433292b88b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf147190000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>Record Summarization provider</target_name>
+<type>One API Feature Provider</type>
+<update_domain>global</update_domain>
+<update_guid>8a640a70c0c443100383547d662684f7</update_guid>
+<update_guid_history>8a640a70c0c443100383547d662684f7:-391869693</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_service_plan_feature_ead946f859c443107f44d433292b8893</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="one_api_service_plan_feature"&gt;&lt;one_api_service_plan_feature action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applicability_condition/&gt;&lt;applicability_condition_table/&gt;&lt;applicability_script&gt;&lt;![CDATA[(function(featureInput, previousFeatureOutputs) {  
+	/* customize condition logic here, return true or false */  
+	return true;
+  })(featureInput, previousFeatureOutputs);]]&gt;&lt;/applicability_script&gt;&lt;applicability_type&gt;script&lt;/applicability_type&gt;&lt;delay_output_processing&gt;false&lt;/delay_output_processing&gt;&lt;depends_on/&gt;&lt;depends_on_list/&gt;&lt;error_policy&gt;continue_service_plan_execution&lt;/error_policy&gt;&lt;feature display_value="3b106cfcff4742102284ffffffffff52"&gt;56d946f859c443107f44d433292b888b&lt;/feature&gt;&lt;return_request&gt;false&lt;/return_request&gt;&lt;service_plan display_value="___$y$t3m_bu1163r___-3b106cfcff4742102284ffffffffff52-default"&gt;a2d946f859c443107f44d433292b8891&lt;/service_plan&gt;&lt;sys_class_name&gt;one_api_service_plan_feature&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-02 07:10:01&lt;/sys_created_on&gt;&lt;sys_id&gt;ead946f859c443107f44d433292b8893&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;___$y$t3m_bu1163r___-3b106cfcff4742102284ffffffffff52-default: 3b106cfcff4742102284ffffffffff52&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;one_api_service_plan_feature_ead946f859c443107f44d433292b8893&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 07:10:01&lt;/sys_updated_on&gt;&lt;timeout_policy&gt;continue_service_plan_execution&lt;/timeout_policy&gt;&lt;timeout_sec&gt;60&lt;/timeout_sec&gt;&lt;/one_api_service_plan_feature&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-791730493</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>3eba02f859c443107f44d433292b88b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4d070dbc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>___$y$t3m_bu1163r___-3b106cfcff4742102284ffffffffff52-default: 3b106cfcff4742102284ffffffffff52</target_name>
+<type>One API Service Plan Feature</type>
+<update_domain>global</update_domain>
+<update_guid>a2d946f805c44310ee64a56c70f29295</update_guid>
+<update_guid_history>a2d946f805c44310ee64a56c70f29295:-791730493</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</application>
+<category>customer</category>
+<comments/>
+<name>sn_nowassist_skill_config_status_fbb22ae6c382165094349c3d05013122</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config_status"><sn_nowassist_skill_config_status action="INSERT_OR_UPDATE"><active>true</active><in_mobile_active>false</in_mobile_active><in_mobile_roles/><in_product_active>false</in_product_active><in_product_roles>sn_si.analyst,sn_si.manager</in_product_roles><skill_config display_value="Correlation insights generation">bbb22ae6c382165094349c3d05013121</skill_config><sys_class_name>sn_nowassist_skill_config_status</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2024-11-26 17:00:17</sys_created_on><sys_domain>global</sys_domain><sys_id>fbb22ae6c382165094349c3d05013122</sys_id><sys_mod_count>6</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Now Assist for Security Incident Response (SIR)" source="sn_sec_gen_ai">45d99819ce6902101482862f40b29077</sys_package><sys_policy/><sys_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</sys_scope><sys_update_name>sn_nowassist_skill_config_status_fbb22ae6c382165094349c3d05013122</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:44:50</sys_updated_on></sn_nowassist_skill_config_status></record_update>]]></payload>
+<payload_hash>1962810098</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>43ba02f859c443107f44d433292b88ba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf001160000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name/>
+<type>Now Assist Skill Config Status</type>
+<update_domain>global</update_domain>
+<update_guid>b11442fc13844310d1cf7124187763cc</update_guid>
+<update_guid_history>b11442fc13844310d1cf7124187763cc:1962810098,a014c63073c44310c4ce691d91451de4:1350924561</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_7d64827059c443107f44d433292b8838</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>f4cc3204b9cbe110f8776cdf93697a77</source><source_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:13</sys_created_on><sys_id>7d64827059c443107f44d433292b8838</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1923d9ddd1d22110f877c76675ff5b9d</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_7d64827059c443107f44d433292b8838</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:13</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>2104671996</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>43ba02f859c443107f44d433292b88bd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf143b10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>1923d9ddd1d22110f877c76675ff5b9d</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>7564827016c4431093f630291c73173a</update_guid>
+<update_guid_history>7564827016c4431093f630291c73173a:2104671996</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_8e458eb059c443107f44d433292b88d0</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>3ee89d52533301107253ddeeff7b12b0</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:03</sys_created_on><sys_id>8e458eb059c443107f44d433292b88d0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_8e458eb059c443107f44d433292b88d0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:03</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>708275552</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>43ba0e3c59c443107f44d433292b883d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf4c5b70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>06458eb011c44310321a0498afa878d2</update_guid>
+<update_guid_history>06458eb011c44310321a0498afa878d2:708275552</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_2784c27059c443107f44d433292b88cc</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="2784c27059c443107f44d433292b88cc" sys_domain="global" table="var__m_sn_nowassist_skill_config_var_1f55a20593010210aa5730f1648918a4" version="3" view=""><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>var__m_sn_nowassist_skill_config_var_1f55a20593010210aa5730f1648918a4</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2784c27059c443107f44d433292b88cc</sys_id><sys_mod_count>0</sys_mod_count><sys_name>var__m_sn_nowassist_skill_config_var_1f55a20593010210aa5730f1648918a4</sys_name><sys_overrides/><sys_package display_value="Platform AI Agents and Skills" source="sn_uxc_gen_ai">1923d9ddd1d22110f877c76675ff5b9d</sys_package><sys_policy/><sys_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</sys_scope><sys_update_name>sys_ui_section_2784c27059c443107f44d433292b88cc</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:52</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>1490250442</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>43ba0e3c59c443107f44d433292b8840</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf1dedc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table>var__m_sn_nowassist_skill_config_var_1f55a20593010210aa5730f1648918a4</table>
+<target_name/>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>ab84c27064c44310111f929f88ac53cf</update_guid>
+<update_guid_history>ab84c27064c44310111f929f88ac53cf:1490250442,6b84c27030c443104de3c5d27c0cd4ce:1490250442</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</application>
+<category>customer</category>
+<comments/>
+<name>sn_nowassist_skill_config_status_642c651e433d12106bdcff157fb8f2ea</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config_status"><sn_nowassist_skill_config_status action="INSERT_OR_UPDATE"><active>true</active><in_mobile_active>false</in_mobile_active><in_mobile_roles/><in_product_active>true</in_product_active><in_product_roles>sn_si.analyst,sn_si.manager</in_product_roles><skill_config display_value="Resolution notes generation">5b0e71d5779ac210c14231440c5a9977</skill_config><sys_class_name>sn_nowassist_skill_config_status</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2024-11-13 08:07:30</sys_created_on><sys_domain>global</sys_domain><sys_id>642c651e433d12106bdcff157fb8f2ea</sys_id><sys_mod_count>44</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Now Assist for Security Incident Response (SIR)" source="sn_sec_gen_ai">45d99819ce6902101482862f40b29077</sys_package><sys_policy/><sys_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</sys_scope><sys_update_name>sn_nowassist_skill_config_status_642c651e433d12106bdcff157fb8f2ea</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:48:16</sys_updated_on></sn_nowassist_skill_config_status></record_update>]]></payload>
+<payload_hash>-2039624559</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>47ba02f859c443107f44d433292b88b9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf325c90000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name/>
+<type>Now Assist Skill Config Status</type>
+<update_domain>global</update_domain>
+<update_guid>44e402b0a1c44310ccce11c175cba924</update_guid>
+<update_guid_history>44e402b0a1c44310ccce11c175cba924:-2039624559,72c406b008c4431005355aea670b702a:25024274,b6c406b030c44310963480fe0a781e28:1782029773</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_6973c6fc598443107f44d433292b8892</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>c4cace15fb6c52101e71f67465efdc45</source><source_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:05</sys_created_on><sys_id>6973c6fc598443107f44d433292b8892</sys_id><sys_mod_count>0</sys_mod_count><sys_name>45d99819ce6902101482862f40b29077</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_6973c6fc598443107f44d433292b8892</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:05</sys_updated_on><target element="short_description" name="task" target_table="sys_dictionary">ca82c15b413132107f44283b614619aa</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_dictionary</target_table><target_type>5</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-966665403</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>47ba02f859c443107f44d433292b88bc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced7d530000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>45d99819ce6902101482862f40b29077</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>6973c6fc0e8443108a7cba47a9f83193</update_guid>
+<update_guid_history>6973c6fc0e8443108a7cba47a9f83193:-966665403</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_f7654af059c443107f44d433292b883a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>525b719a4754d210534f84bd416d433d</source><source_scope display_value="Recommended Actions for Security Operations">9ed1680633fb021004ce01989d5c7bef</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:43</sys_created_on><sys_id>f7654af059c443107f44d433292b883a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>9ed1680633fb021004ce01989d5c7bef</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_f7654af059c443107f44d433292b883a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:43</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>758545709</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>47ba0e3c59c443107f44d433292b883f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf562a20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>9ed1680633fb021004ce01989d5c7bef</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>7f654af028c443104f076c9e92efe43b</update_guid>
+<update_guid_history>7f654af028c443104f076c9e92efe43b:758545709</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_2d73c6fc598443107f44d433292b8894</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>c4cace15fb6c52101e71f67465efdc45</source><source_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:05</sys_created_on><sys_id>2d73c6fc598443107f44d433292b8894</sys_id><sys_mod_count>0</sys_mod_count><sys_name>45d99819ce6902101482862f40b29077</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_2d73c6fc598443107f44d433292b8894</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:05</sys_updated_on><target element="description" name="task" target_table="sys_dictionary">c682c15b413132107f44283b614619ae</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_dictionary</target_table><target_type>5</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-773683479</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>4bba02f859c443107f44d433292b88bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced7d870000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>45d99819ce6902101482862f40b29077</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>2d73c6fc0f844310f84b7987ccac9295</update_guid>
+<update_guid_history>2d73c6fc0f844310f84b7987ccac9295:-773683479</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_d7650af059c443107f44d433292b88dd</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>d6f6fa09773a0210c14231440c5a9900</source><source_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:41</sys_created_on><sys_id>d7650af059c443107f44d433292b88dd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>45d99819ce6902101482862f40b29077</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_d7650af059c443107f44d433292b88dd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:41</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-306974738</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>4bba0e3c59c443107f44d433292b883e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf55b680000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>45d99819ce6902101482862f40b29077</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>9b650af0a2c44310ef4e67fe94400bde</update_guid>
+<update_guid_history>9b650af0a2c44310ef4e67fe94400bde:-306974738</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</application>
+<category>customer</category>
+<comments/>
+<name>sys_gen_ai_skill_applicability_d4aff55d779ac210c14231440c5a9991</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_gen_ai_skill_applicability"&gt;&lt;sys_gen_ai_skill_applicability action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition/&gt;&lt;condition_mode&gt;simple&lt;/condition_mode&gt;&lt;condition_script&gt;&lt;![CDATA[(function executeCondition(/* glide record */ current) {   
+	// customize condition logic here, return true or false   
+	return false;
+})(current);]]&gt;&lt;/condition_script&gt;&lt;roles&gt;sn_si.analyst,sn_si.manager&lt;/roles&gt;&lt;skill_id display_value="Generate resolution notes"&gt;abe04b5f1b307110f9ddb888cc4bcbc7&lt;/skill_id&gt;&lt;sys_class_name&gt;sys_gen_ai_skill_applicability&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2024-05-20 07:18:59&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;d4aff55d779ac210c14231440c5a9991&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_name&gt;abe04b5f1b307110f9ddb888cc4bcbc7&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Now Assist for Security Incident Response (SIR)" source="sn_sec_gen_ai"&gt;45d99819ce6902101482862f40b29077&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Now Assist for Security Incident Response (SIR)"&gt;45d99819ce6902101482862f40b29077&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_gen_ai_skill_applicability_d4aff55d779ac210c14231440c5a9991&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:47:55&lt;/sys_updated_on&gt;&lt;/sys_gen_ai_skill_applicability&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-2055727997</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>4fba02f859c443107f44d433292b88ba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf2d6ee0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>abe04b5f1b307110f9ddb888cc4bcbc7</target_name>
+<type>Generative AI Skill Applicability</type>
+<update_domain>global</update_domain>
+<update_guid>43c4c6b047c44310dc48a94ed773b4e9</update_guid>
+<update_guid_history>43c4c6b047c44310dc48a94ed773b4e9:-2055727997,0fc4c6b03bc443103bc9fdeb54a71cca:340447812</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_bf65ceb059c443107f44d433292b8801</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>585f36193b8d921085dd612c95e45a44</source><source_scope display_value="Recommended Actions for Security Operations">9ed1680633fb021004ce01989d5c7bef</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:43</sys_created_on><sys_id>bf65ceb059c443107f44d433292b8801</sys_id><sys_mod_count>0</sys_mod_count><sys_name>9ed1680633fb021004ce01989d5c7bef</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_bf65ceb059c443107f44d433292b8801</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:43</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>517150367</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>4fba0e3c59c443107f44d433292b883d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf564390000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>9ed1680633fb021004ce01989d5c7bef</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>f365ceb065c44310913d5ea4dbc68203</update_guid>
+<update_guid_history>f365ceb065c44310913d5ea4dbc68203:517150367</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_feature_c2640a7059c443107f44d433292b88ce</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_feature"><one_api_feature action="INSERT_OR_UPDATE"><input_processor display_value="OneExtendGenericCapabilityRequestProcessor">a7eb538353111110c271ddeeff7b12a8</input_processor><name>b943b4f6872c0210fa6ecbfc0ebb35d5</name><output_processor display_value="OneExtendCapabilityResponseProcessor">3a90ff027f50121032d293f10d866518</output_processor><short_description>Auto Generated </short_description><sys_class_name>one_api_feature</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:13</sys_created_on><sys_id>c2640a7059c443107f44d433292b88ce</sys_id><sys_mod_count>0</sys_mod_count><sys_name>b943b4f6872c0210fa6ecbfc0ebb35d5</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>one_api_feature_c2640a7059c443107f44d433292b88ce</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:13</sys_updated_on></one_api_feature></record_update>]]></payload>
+<payload_hash>1669875306</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>72ba02f859c443107f44d433292b88b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf146fe0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>b943b4f6872c0210fa6ecbfc0ebb35d5</target_name>
+<type>One API Feature</type>
+<update_domain>global</update_domain>
+<update_guid>ca640a7058c44310890eff14b02c52cf</update_guid>
+<update_guid_history>ca640a7058c44310890eff14b02c52cf:1669875306</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_feature_35738efc598443107f44d433292b88f0</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_feature"><one_api_feature action="INSERT_OR_UPDATE"><input_processor display_value="OneExtendGenericCapabilityRequestProcessor">a7eb538353111110c271ddeeff7b12a8</input_processor><name>98825dc9438892105898347499b8f2b6</name><output_processor display_value="OneExtendCapabilityResponseProcessor">3a90ff027f50121032d293f10d866518</output_processor><short_description>Auto Generated </short_description><sys_class_name>one_api_feature</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:06</sys_created_on><sys_id>35738efc598443107f44d433292b88f0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>98825dc9438892105898347499b8f2b6</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>one_api_feature_35738efc598443107f44d433292b88f0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:06</sys_updated_on></one_api_feature></record_update>]]></payload>
+<payload_hash>744604906</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:51</sys_created_on>
+<sys_id>76ba02f859c443107f44d433292b88b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced83700000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:51</sys_updated_on>
+<table/>
+<target_name>98825dc9438892105898347499b8f2b6</target_name>
+<type>One API Feature</type>
+<update_domain>global</update_domain>
+<update_guid>b1738efcff8443107552aa7a731038f2</update_guid>
+<update_guid_history>b1738efcff8443107552aa7a731038f2:744604906</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_service_plan_feature_46640a7059c443107f44d433292b88fb</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="one_api_service_plan_feature"&gt;&lt;one_api_service_plan_feature action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applicability_condition/&gt;&lt;applicability_condition_table/&gt;&lt;applicability_script&gt;&lt;![CDATA[(function(featureInput, previousFeatureOutputs) {  
+	/* customize condition logic here, return true or false */  
+	return true;
+  })(featureInput, previousFeatureOutputs);]]&gt;&lt;/applicability_script&gt;&lt;applicability_type&gt;script&lt;/applicability_type&gt;&lt;delay_output_processing&gt;false&lt;/delay_output_processing&gt;&lt;depends_on/&gt;&lt;depends_on_list/&gt;&lt;error_policy&gt;continue_service_plan_execution&lt;/error_policy&gt;&lt;feature display_value="b943b4f6872c0210fa6ecbfc0ebb35d5"&gt;c2640a7059c443107f44d433292b88ce&lt;/feature&gt;&lt;return_request&gt;true&lt;/return_request&gt;&lt;service_plan display_value="___$y$t3m_bu1163r___-b943b4f6872c0210fa6ecbfc0ebb35d5-default"&gt;4e640a7059c443107f44d433292b88f8&lt;/service_plan&gt;&lt;sys_class_name&gt;one_api_service_plan_feature&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-02 06:46:14&lt;/sys_created_on&gt;&lt;sys_id&gt;46640a7059c443107f44d433292b88fb&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;___$y$t3m_bu1163r___-b943b4f6872c0210fa6ecbfc0ebb35d5-default: b943b4f6872c0210fa6ecbfc0ebb35d5&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;one_api_service_plan_feature_46640a7059c443107f44d433292b88fb&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:46:14&lt;/sys_updated_on&gt;&lt;timeout_policy&gt;continue_service_plan_execution&lt;/timeout_policy&gt;&lt;timeout_sec&gt;60&lt;/timeout_sec&gt;&lt;/one_api_service_plan_feature&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-118852396</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>7aba02f859c443107f44d433292b88b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf1475e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>___$y$t3m_bu1163r___-b943b4f6872c0210fa6ecbfc0ebb35d5-default: b943b4f6872c0210fa6ecbfc0ebb35d5</target_name>
+<type>One API Service Plan Feature</type>
+<update_domain>global</update_domain>
+<update_guid>ca640a70b4c4431097f24d82eb13a1fc</update_guid>
+<update_guid_history>ca640a70b4c4431097f24d82eb13a1fc:-118852396</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_service_plan_4e640a7059c443107f44d433292b88f8</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_service_plan"><one_api_service_plan action="INSERT_OR_UPDATE"><active>true</active><input_processor/><name>___$y$t3m_bu1163r___-b943b4f6872c0210fa6ecbfc0ebb35d5-default</name><output_processor display_value="OneExtendOutputProcessor">250bd34353111110c271ddeeff7b12da</output_processor><sys_class_name>one_api_service_plan</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:14</sys_created_on><sys_id>4e640a7059c443107f44d433292b88f8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>___$y$t3m_bu1163r___-b943b4f6872c0210fa6ecbfc0ebb35d5-default</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>one_api_service_plan_4e640a7059c443107f44d433292b88f8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:14</sys_updated_on><timeout_ms>60000</timeout_ms></one_api_service_plan></record_update>]]></payload>
+<payload_hash>-1194829045</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>7eba02f859c443107f44d433292b88b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf147350000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>___$y$t3m_bu1163r___-b943b4f6872c0210fa6ecbfc0ebb35d5-default</target_name>
+<type>One API Service Plan</type>
+<update_domain>global</update_domain>
+<update_guid>82640a7058c44310d8066ee9c9d4f3fa</update_guid>
+<update_guid_history>82640a7058c44310d8066ee9c9d4f3fa:-1194829045</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_3fa60a3459c443107f44d433292b88d0</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>fe0577c653cc11103733ddeeff7b12c6</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:56:10</sys_created_on><sys_id>3fa60a3459c443107f44d433292b88d0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_3fa60a3459c443107f44d433292b88d0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:56:10</sys_updated_on><target element="close_notes" name="task" target_table="sys_dictionary">4a82c15b413132107f44283b614619bb</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_dictionary</target_table><target_type>5</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1831064329</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>83ba02f859c443107f44d433292b88bc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cfa61940000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>37a60e74aac443104283e5feb8abdabd</update_guid>
+<update_guid_history>37a60e74aac443104283e5feb8abdabd:-1831064329</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_f3654af059c443107f44d433292b8848</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>62f8bfbbc32d295063973bec05013155</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:43</sys_created_on><sys_id>f3654af059c443107f44d433292b8848</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_f3654af059c443107f44d433292b8848</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:43</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>687475876</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>83ba0e3c59c443107f44d433292b883f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf563a20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>77654af01bc44310a558da39bc778949</update_guid>
+<update_guid_history>77654af01bc44310a558da39bc778949:687475876</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_13650af059c443107f44d433292b88da</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>6567756adff2110068c383f36bf263a8</source><source_scope display_value="Global">global</source_scope><source_table>sys_script</source_table><source_type>0</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:41</sys_created_on><sys_id>13650af059c443107f44d433292b88da</sys_id><sys_mod_count>0</sys_mod_count><sys_name>global</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_13650af059c443107f44d433292b88da</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:41</sys_updated_on><target element="short_description" name="task" target_table="sys_dictionary">ca82c15b413132107f44283b614619aa</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_dictionary</target_table><target_type>5</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>1728507283</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>87ba02f859c443107f44d433292b88bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf55b390000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>global</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>d3650af0bfc44310c48209e3698a0fdb</update_guid>
+<update_guid_history>d3650af0bfc44310c48209e3698a0fdb:1728507283</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_d3650af059c443107f44d433292b88d0</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>2dcb6cd6c7d311102450ed6c95c26015</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:41</sys_created_on><sys_id>d3650af059c443107f44d433292b88d0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_d3650af059c443107f44d433292b88d0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:41</sys_updated_on><target name="sn_si_edr_profile" target_table="sys_db_object">11ec4f35609e72107f440c274c592e10</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>1464804556</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>87ba0e3c59c443107f44d433292b883e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf55a1a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>1b650af005c44310f8b86e21dde4f6d1</update_guid>
+<update_guid_history>1b650af005c44310f8b86e21dde4f6d1:1464804556</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</application>
+<category>customer</category>
+<comments/>
+<name>sys_gen_ai_skill_applicability_2f9dbcddc3d29e5094349c3d05013175</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_gen_ai_skill_applicability"&gt;&lt;sys_gen_ai_skill_applicability action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition/&gt;&lt;condition_mode&gt;simple&lt;/condition_mode&gt;&lt;condition_script&gt;&lt;![CDATA[(function executeCondition(/* glide record */ current) {   
+	// customize condition logic here, return true or false   
+	return false;
+})(current);]]&gt;&lt;/condition_script&gt;&lt;roles&gt;sn_si.manager,sn_si.analyst&lt;/roles&gt;&lt;skill_id display_value="Generate correlation insights"&gt;91c40b6a3bc6de10113e532916e45a08&lt;/skill_id&gt;&lt;sys_class_name&gt;sys_gen_ai_skill_applicability&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2024-12-04 22:41:43&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;2f9dbcddc3d29e5094349c3d05013175&lt;/sys_id&gt;&lt;sys_mod_count&gt;11&lt;/sys_mod_count&gt;&lt;sys_name&gt;91c40b6a3bc6de10113e532916e45a08&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Now Assist for Security Incident Response (SIR)" source="sn_sec_gen_ai"&gt;45d99819ce6902101482862f40b29077&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Now Assist for Security Incident Response (SIR)"&gt;45d99819ce6902101482862f40b29077&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_gen_ai_skill_applicability_2f9dbcddc3d29e5094349c3d05013175&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:44:45&lt;/sys_updated_on&gt;&lt;/sys_gen_ai_skill_applicability&gt;&lt;/record_update&gt;</payload>
+<payload_hash>591004663</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>8bba02f859c443107f44d433292b88ba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cefeea20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>91c40b6a3bc6de10113e532916e45a08</target_name>
+<type>Generative AI Skill Applicability</type>
+<update_domain>global</update_domain>
+<update_guid>ec148e30d8c44310b4fcdff8e6973dcf</update_guid>
+<update_guid_history>ec148e30d8c44310b4fcdff8e6973dcf:591004663,6814c6304ac44310521d0e9b97b177e8:591004663</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_b5640a7059c443107f44d433292b88c7</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>f4cc3204b9cbe110f8776cdf93697a77</source><source_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:13</sys_created_on><sys_id>b5640a7059c443107f44d433292b88c7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1923d9ddd1d22110f877c76675ff5b9d</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_b5640a7059c443107f44d433292b88c7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:13</sys_updated_on><target name="sn_si_task" target_table="sys_db_object">59ec0f35609e72107f440c274c592ef0</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>1891664135</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>8bba0e3c59c443107f44d433292b883d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf144820000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>1923d9ddd1d22110f877c76675ff5b9d</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>b5640a70dbc443109b98cd70ef3ce4c8</update_guid>
+<update_guid_history>b5640a70dbc443109b98cd70ef3ce4c8:1891664135</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_faa3c23059c443107f44d433292b88e2</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="faa3c23059c443107f44d433292b88e2" sys_domain="global" table="var__m_sn_nowassist_skill_config_var_d51b3a7d25cb3110f8776ab691d522af" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>availability_type</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:43:00</sys_created_on><sys_id>bea3c23059c443107f44d433292b88e4</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="var__m_sn_nowassist_skill_config_var_d51b3a7d25cb3110f8776ab691d522af" sys_domain="global" view="Default view">faa3c23059c443107f44d433292b88e2</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:43:00</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>availability_table</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:43:00</sys_created_on><sys_id>b6a3c23059c443107f44d433292b88e5</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="var__m_sn_nowassist_skill_config_var_d51b3a7d25cb3110f8776ab691d522af" sys_domain="global" view="Default view">faa3c23059c443107f44d433292b88e2</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:43:00</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>availability_condition</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:43:00</sys_created_on><sys_id>bea3c23059c443107f44d433292b88e5</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="var__m_sn_nowassist_skill_config_var_d51b3a7d25cb3110f8776ab691d522af" sys_domain="global" view="Default view">faa3c23059c443107f44d433292b88e2</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:43:00</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>var__m_sn_nowassist_skill_config_var_d51b3a7d25cb3110f8776ab691d522af</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:43:00</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>faa3c23059c443107f44d433292b88e2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>var__m_sn_nowassist_skill_config_var_d51b3a7d25cb3110f8776ab691d522af</sys_name><sys_overrides/><sys_package display_value="Platform AI Agents and Skills" source="sn_uxc_gen_ai">1923d9ddd1d22110f877c76675ff5b9d</sys_package><sys_policy/><sys_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</sys_scope><sys_update_name>sys_ui_section_faa3c23059c443107f44d433292b88e2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:43:00</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-1744043068</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>8bba0e3c59c443107f44d433292b8840</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cee522f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table>var__m_sn_nowassist_skill_config_var_d51b3a7d25cb3110f8776ab691d522af</table>
+<target_name/>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>36a3c230dec44310b663d9afb93980e7</update_guid>
+<update_guid_history>36a3c230dec44310b663d9afb93980e7:-1744043068,b6a3c230bbc44310397bdb7ac9b4f6e4:-759419498</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sn_nowassist_skill_config_status_9ea3023059c443107f44d433292b88c6</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config_status"><sn_nowassist_skill_config_status action="INSERT_OR_UPDATE"><active>true</active><in_mobile_active>false</in_mobile_active><in_mobile_roles/><in_product_active>true</in_product_active><in_product_roles>sn_si.analyst,sn_si.manager</in_product_roles><skill_config display_value="Post incident analysis">6c825dc9438892105898347499b8f2e3</skill_config><sys_class_name>sn_nowassist_skill_config_status</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:57</sys_created_on><sys_domain>global</sys_domain><sys_id>9ea3023059c443107f44d433292b88c6</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sn_nowassist_skill_config_status_9ea3023059c443107f44d433292b88c6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:43:03</sys_updated_on></sn_nowassist_skill_config_status></record_update>]]></payload>
+<payload_hash>2003993870</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>8fba02f859c443107f44d433292b88b9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cee5dbb0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name/>
+<type>Now Assist Skill Config Status</type>
+<update_domain>global</update_domain>
+<update_guid>2fa386fc2d84431075da7d850e561a66</update_guid>
+<update_guid_history>2fa386fc2d84431075da7d850e561a66:2003993870,daa3023022c443102f4be13b273705c8:-1804719985</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_7d640a7059c443107f44d433292b88c4</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>f4cc3204b9cbe110f8776cdf93697a77</source><source_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:13</sys_created_on><sys_id>7d640a7059c443107f44d433292b88c4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1923d9ddd1d22110f877c76675ff5b9d</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_7d640a7059c443107f44d433292b88c4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:13</sys_updated_on><target name="sn_si_m2m_task_affected_user" target_table="sys_db_object">6d1d4b75609e72107f440c274c592e69</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1732848571</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>8fba02f859c443107f44d433292b88bc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf144570000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>1923d9ddd1d22110f877c76675ff5b9d</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>7d640a703ac44310467351fb192c44c5</update_guid>
+<update_guid_history>7d640a703ac44310467351fb192c44c5:-1732848571</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_87068a3459c443107f44d433292b8878</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>write</operation><rca_type>real_rca</rca_type><source>f4cc3204b9cbe110f8776cdf93697a77</source><source_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:53:23</sys_created_on><sys_id>87068a3459c443107f44d433292b8878</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1923d9ddd1d22110f877c76675ff5b9d</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_87068a3459c443107f44d433292b8878</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:53:23</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>407748915</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>8fba0e3c59c443107f44d433292b883c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf7d5ad0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>1923d9ddd1d22110f877c76675ff5b9d</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>47068a3453c44310f81dd112f7c0a77a</update_guid>
+<update_guid_history>47068a3453c44310f81dd112f7c0a77a:407748915</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_ff654af059c443107f44d433292b8840</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>0d49ed2d0ba323008401818393673ae2</source><source_scope display_value="Global">global</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:43</sys_created_on><sys_id>ff654af059c443107f44d433292b8840</sys_id><sys_mod_count>0</sys_mod_count><sys_name>global</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_ff654af059c443107f44d433292b8840</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:43</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-248960617</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>8fba0e3c59c443107f44d433292b883f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf563160000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>global</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>b3654af02cc4431088a1cb7f344b2c42</update_guid>
+<update_guid_history>b3654af02cc4431088a1cb7f344b2c42:-248960617</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist Admin Console">7c395aaa53003110453cddeeff7b123c</application>
+<category>customer</category>
+<comments/>
+<name>sn_nowassist_settings_d536cddfe4e03910f8777f9b11956480</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_settings"><sn_nowassist_settings action="INSERT_OR_UPDATE"><active>true</active><name>Now Assist Panel Settings</name><sys_class_name>sn_nowassist_settings</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2023-08-14 12:14:55</sys_created_on><sys_domain>global</sys_domain><sys_id>d536cddfe4e03910f8777f9b11956480</sys_id><sys_mod_count>71</sys_mod_count><sys_name>Now Assist Panel Settings</sys_name><sys_overrides/><sys_package display_value="Now Assist Admin Console" source="sn_nowassist_admin">7c395aaa53003110453cddeeff7b123c</sys_package><sys_policy/><sys_scope display_value="Now Assist Admin Console">7c395aaa53003110453cddeeff7b123c</sys_scope><sys_update_name>sn_nowassist_settings_d536cddfe4e03910f8777f9b11956480</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:36:27</sys_updated_on><type>nap</type><variable/></sn_nowassist_settings><sys_variable_value action="delete_multiple" query="document_key=d536cddfe4e03910f8777f9b11956480"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sn_nowassist_settings</document><document_key>d536cddfe4e03910f8777f9b11956480</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2023-08-21 15:20:29</sys_created_on><sys_id>7bc3b9e5433831101cb092621ab8f28d</sys_id><sys_mod_count>43</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:36:27</sys_updated_on><value>1</value><variable display_value="NAP Enabled">c055c5dfe4e03910f8777f9b119564ec</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sn_nowassist_settings</document><document_key>d536cddfe4e03910f8777f9b11956480</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2023-08-21 10:41:41</sys_created_on><sys_id>fbf3f4a543f031101cb092621ab8f2eb</sys_id><sys_mod_count>16</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2023-08-22 07:57:21</sys_updated_on><value>action_designer,admin,role_delegator,connection_admin,sn_secrets.secret_manager,cmdb_ms_admin</value><variable display_value="">5d1e64e877307110dfe21f130e5a992a</variable></sys_variable_value></record_update>]]></payload>
+<payload_hash>1468172025</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>b2ba02f859c443107f44d433292b88b9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ce854000000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>Now Assist Panel Settings</target_name>
+<type>Now Assist Settings</type>
+<update_domain>global</update_domain>
+<update_guid>f2228a7c02844310b84f840a8a9e9dd9</update_guid>
+<update_guid_history>f2228a7c02844310b84f840a8a9e9dd9:1468172025,f6228a7c538443109e275c7ec15b12d7:195813673</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_service_plan_feature_0a73cefc598443107f44d433292b8812</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="one_api_service_plan_feature"&gt;&lt;one_api_service_plan_feature action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applicability_condition/&gt;&lt;applicability_condition_table/&gt;&lt;applicability_script&gt;&lt;![CDATA[(function(featureInput, previousFeatureOutputs) {  
+	/* customize condition logic here, return true or false */  
+	return true;
+  })(featureInput, previousFeatureOutputs);]]&gt;&lt;/applicability_script&gt;&lt;applicability_type&gt;script&lt;/applicability_type&gt;&lt;delay_output_processing&gt;false&lt;/delay_output_processing&gt;&lt;depends_on/&gt;&lt;depends_on_list/&gt;&lt;error_policy&gt;continue_service_plan_execution&lt;/error_policy&gt;&lt;feature display_value="98825dc9438892105898347499b8f2b6"&gt;35738efc598443107f44d433292b88f0&lt;/feature&gt;&lt;return_request&gt;false&lt;/return_request&gt;&lt;service_plan display_value="___$y$t3m_bu1163r___-98825dc9438892105898347499b8f2b6-default"&gt;ca738efc598443107f44d433292b88f6&lt;/service_plan&gt;&lt;sys_class_name&gt;one_api_service_plan_feature&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-02 06:42:07&lt;/sys_created_on&gt;&lt;sys_id&gt;0a73cefc598443107f44d433292b8812&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;___$y$t3m_bu1163r___-98825dc9438892105898347499b8f2b6-default: 98825dc9438892105898347499b8f2b6&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;one_api_service_plan_feature_0a73cefc598443107f44d433292b8812&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:42:07&lt;/sys_updated_on&gt;&lt;timeout_policy&gt;continue_service_plan_execution&lt;/timeout_policy&gt;&lt;timeout_sec&gt;60&lt;/timeout_sec&gt;&lt;/one_api_service_plan_feature&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1921261741</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>b6ba02f859c443107f44d433292b88b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced85b10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>___$y$t3m_bu1163r___-98825dc9438892105898347499b8f2b6-default: 98825dc9438892105898347499b8f2b6</target_name>
+<type>One API Service Plan Feature</type>
+<update_domain>global</update_domain>
+<update_guid>ca73cefcb6844310c4592754d0984214</update_guid>
+<update_guid_history>ca73cefcb6844310c4592754d0984214:1921261741</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_feature_provider_d6d946f859c443107f44d433292b888e</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="one_api_feature_provider"&gt;&lt;one_api_feature_provider action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;feature display_value="3b106cfcff4742102284ffffffffff52"&gt;56d946f859c443107f44d433292b888b&lt;/feature&gt;&lt;feature_service display_value="OneExtendGenericProvider"&gt;5233278353111110c271ddeeff7b129b&lt;/feature_service&gt;&lt;feature_service_factory&gt;&lt;![CDATA[(function() { return new global.OneExtendGenericProvider(); })()]]&gt;&lt;/feature_service_factory&gt;&lt;name&gt;VA Input Extraction provider&lt;/name&gt;&lt;short_description&gt;Auto Generated &lt;/short_description&gt;&lt;sys_class_name&gt;one_api_feature_provider&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-02 07:10:00&lt;/sys_created_on&gt;&lt;sys_id&gt;d6d946f859c443107f44d433292b888e&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;VA Input Extraction provider&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;one_api_feature_provider_d6d946f859c443107f44d433292b888e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 07:10:00&lt;/sys_updated_on&gt;&lt;type&gt;FDIH Subflow&lt;/type&gt;&lt;type_document display_value="Now LLM Integration"&gt;936e514a53b3b110f028ddeeff7b128c&lt;/type_document&gt;&lt;/one_api_feature_provider&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1526375936</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>baba02f859c443107f44d433292b88b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4d070ce80000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>VA Input Extraction provider</target_name>
+<type>One API Feature Provider</type>
+<update_domain>global</update_domain>
+<update_guid>22d946f8b6c443109b700e1c74d00b90</update_guid>
+<update_guid_history>22d946f8b6c443109b700e1c74d00b90:1526375936</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_feature_56d946f859c443107f44d433292b888b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_feature"><one_api_feature action="INSERT_OR_UPDATE"><input_processor display_value="OneExtendGenericCapabilityRequestProcessor">a7eb538353111110c271ddeeff7b12a8</input_processor><name>3b106cfcff4742102284ffffffffff52</name><output_processor display_value="OneExtendCapabilityResponseProcessor">3a90ff027f50121032d293f10d866518</output_processor><short_description>Auto Generated </short_description><sys_class_name>one_api_feature</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 07:10:00</sys_created_on><sys_id>56d946f859c443107f44d433292b888b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>3b106cfcff4742102284ffffffffff52</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>one_api_feature_56d946f859c443107f44d433292b888b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 07:10:00</sys_updated_on></one_api_feature></record_update>]]></payload>
+<payload_hash>-154307158</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>beba02f859c443107f44d433292b88b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4d070bef0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>3b106cfcff4742102284ffffffffff52</target_name>
+<type>One API Feature</type>
+<update_domain>global</update_domain>
+<update_guid>16d946f823c44310e7f159bf91a0c38d</update_guid>
+<update_guid_history>16d946f823c44310e7f159bf91a0c38d:-154307158</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_0dc7caf459c443107f44d433292b886c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>execute</operation><rca_type>real_rca</rca_type><source>279cbd040b500300263a089b37673a41</source><source_scope display_value="Threat Intelligence Support Common">8b068223eb120200cb3aa9bcf106fe82</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 07:00:54</sys_created_on><sys_id>0dc7caf459c443107f44d433292b886c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>8b068223eb120200cb3aa9bcf106fe82</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_0dc7caf459c443107f44d433292b886c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 07:00:54</sys_updated_on><target>2b116516c7f03010b782e36827c26074</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_script_include</target_table><target_type>2</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1969298976</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>c3ba02f859c443107f44d433292b88bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cfeb56b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>8b068223eb120200cb3aa9bcf106fe82</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>4dc7caf43ac4431048384ff77f8c416e</update_guid>
+<update_guid_history>4dc7caf43ac4431048384ff77f8c416e:-1969298976</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_c6058eb059c443107f44d433292b88ec</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>dd111693c7f301102450ed6c95c26065</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:48:57</sys_created_on><sys_id>c6058eb059c443107f44d433292b88ec</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_c6058eb059c443107f44d433292b88ec</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:48:57</sys_updated_on><target name="sn_si_task" target_table="sys_db_object">59ec0f35609e72107f440c274c592ef0</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1632270278</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>c3ba0e3c59c443107f44d433292b883e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf3c64e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>ca058eb084c44310dffbebefd4d843ed</update_guid>
+<update_guid_history>ca058eb084c44310dffbebefd4d843ed:-1632270278</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist Platform Skills">7e3447a6c31d4210f322c87af040ddac</application>
+<category>customer</category>
+<comments/>
+<name>sys_gen_ai_skill_applicability_2a67da5ac3170210f322c87af040dd91</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_gen_ai_skill_applicability"&gt;&lt;sys_gen_ai_skill_applicability action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition/&gt;&lt;condition_mode&gt;simple&lt;/condition_mode&gt;&lt;condition_script&gt;&lt;![CDATA[(function executeCondition(/* glide record */ current) {   
+	// customize condition logic here, return true or false   
+	return false;
+})(current);]]&gt;&lt;/condition_script&gt;&lt;roles&gt;now_assist_panel_user&lt;/roles&gt;&lt;skill_id display_value="Navigation"&gt;2d75d9afc3c20210f322c87af040dd4d&lt;/skill_id&gt;&lt;sys_class_name&gt;sys_gen_ai_skill_applicability&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2024-07-12 04:40:26&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;2a67da5ac3170210f322c87af040dd91&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;2d75d9afc3c20210f322c87af040dd4d&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Now Assist Platform Skills" source="sn_nowassist_gs"&gt;7e3447a6c31d4210f322c87af040ddac&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Now Assist Platform Skills"&gt;7e3447a6c31d4210f322c87af040ddac&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_gen_ai_skill_applicability_2a67da5ac3170210f322c87af040dd91&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:39:14&lt;/sys_updated_on&gt;&lt;/sys_gen_ai_skill_applicability&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;2a67da5ac3170210f322c87af040dd91&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2024-07-23 00:18:34&lt;/sys_created_on&gt;&lt;sys_id&gt;bd2582397f2302102bddc1836c866535&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2024-07-23 00:18:34&lt;/sys_updated_on&gt;&lt;table&gt;sys_gen_ai_skill_applicability&lt;/table&gt;&lt;use_es_latest&gt;false&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>777536001</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>c7ba02f859c443107f44d433292b88ba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ceae1c30000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>2d75d9afc3c20210f322c87af040dd4d</target_name>
+<type>Generative AI Skill Applicability</type>
+<update_domain>global</update_domain>
+<update_guid>fbc2cabc80844310bca19895671999f9</update_guid>
+<update_guid_history>fbc2cabc80844310bca19895671999f9:777536001,b3c2cabc6084431077e42bccd1f5fbf7:-595809504</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_a3654af059c443107f44d433292b8809</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>b3fe0a72c30f42107b0f37977d01317e</source><source_scope display_value="Now Assist context menu">757c34719bf7f10c4a1f9fe81ba8bba3</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:50:42</sys_created_on><sys_id>a3654af059c443107f44d433292b8809</sys_id><sys_mod_count>0</sys_mod_count><sys_name>757c34719bf7f10c4a1f9fe81ba8bba3</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_a3654af059c443107f44d433292b8809</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:50:42</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1921252123</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>c7ba0e3c59c443107f44d433292b883d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf55ee30000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>757c34719bf7f10c4a1f9fe81ba8bba3</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>67654af056c44310a90541175d033e0a</update_guid>
+<update_guid_history>67654af056c44310a90541175d033e0a:-1921252123</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_6aa3c23059c443107f44d433292b88d1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="6aa3c23059c443107f44d433292b88d1" sys_domain="global" table="var__m_sn_nowassist_skill_config_var_068cac229f129210286a472a7a0a1c31" version="3" view=""><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>var__m_sn_nowassist_skill_config_var_068cac229f129210286a472a7a0a1c31</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:59</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6aa3c23059c443107f44d433292b88d1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>var__m_sn_nowassist_skill_config_var_068cac229f129210286a472a7a0a1c31</sys_name><sys_overrides/><sys_package display_value="Now Assist for Security Incident Response (SIR)" source="sn_sec_gen_ai">45d99819ce6902101482862f40b29077</sys_package><sys_policy/><sys_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</sys_scope><sys_update_name>sys_ui_section_6aa3c23059c443107f44d433292b88d1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:59</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>311708978</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>c7ba0e3c59c443107f44d433292b8840</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cee517a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table>var__m_sn_nowassist_skill_config_var_068cac229f129210286a472a7a0a1c31</table>
+<target_name/>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>3ea3c230b3c443100e1b66e5e17431e0</update_guid>
+<update_guid_history>3ea3c230b3c443100e1b66e5e17431e0:311708978,26a3c23045c4431054421c72adab0dd3:311708978</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sn_nowassist_skill_config_status_8784c27059c443107f44d433292b88bb</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config_status"><sn_nowassist_skill_config_status action="INSERT_OR_UPDATE"><active>true</active><in_mobile_active>false</in_mobile_active><in_mobile_roles/><in_product_active>true</in_product_active><in_product_roles>sn_si.analyst,sn_si.manager</in_product_roles><skill_config display_value="Security incident summarization">f355030f77ce0210c14231440c5a99fb</skill_config><sys_class_name>sn_nowassist_skill_config_status</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:51</sys_created_on><sys_domain>global</sys_domain><sys_id>8784c27059c443107f44d433292b88bb</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sn_nowassist_skill_config_status_8784c27059c443107f44d433292b88bb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:57</sys_updated_on></sn_nowassist_skill_config_status></record_update>]]></payload>
+<payload_hash>827473952</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>cbba02f859c443107f44d433292b88b9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf1f2810000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name/>
+<type>Now Assist Skill Config Status</type>
+<update_domain>global</update_domain>
+<update_guid>b4940a309bc443105019ca555799f479</update_guid>
+<update_guid_history>b4940a309bc443105019ca555799f479:827473952,8384c270f1c44310df8472d3ef4d3ebd:1522531775</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_71058ab059c443107f44d433292b881b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>1108dbb453a055103733ddeeff7b1202</source><source_scope display_value="Security Incident Response Workspace">c72ce9dd81a24110d43270b382391aa8</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:48:56</sys_created_on><sys_id>71058ab059c443107f44d433292b881b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c72ce9dd81a24110d43270b382391aa8</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_71058ab059c443107f44d433292b881b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:48:56</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1223449128</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>cbba02f859c443107f44d433292b88bc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf3c26e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>c72ce9dd81a24110d43270b382391aa8</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>f9058ab012c44310fc949b0c8ff18f1c</update_guid>
+<update_guid_history>f9058ab012c44310fc949b0c8ff18f1c:-1223449128</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_f964827059c443107f44d433292b883f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>f4cc3204b9cbe110f8776cdf93697a77</source><source_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:13</sys_created_on><sys_id>f964827059c443107f44d433292b883f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1923d9ddd1d22110f877c76675ff5b9d</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_f964827059c443107f44d433292b883f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:13</sys_updated_on><target element="description" name="task" target_table="sys_dictionary">c682c15b413132107f44283b614619ae</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_dictionary</target_table><target_type>5</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1002660114</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>cbba0e3c59c443107f44d433292b883f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf144370000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>1923d9ddd1d22110f877c76675ff5b9d</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>f964827082c44310113a8fc48ba05e40</update_guid>
+<update_guid_history>f964827082c44310113a8fc48ba05e40:-1002660114</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_3964827059c443107f44d433292b883d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>f4cc3204b9cbe110f8776cdf93697a77</source><source_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:46:13</sys_created_on><sys_id>3964827059c443107f44d433292b883d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1923d9ddd1d22110f877c76675ff5b9d</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_3964827059c443107f44d433292b883d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:46:13</sys_updated_on><target element="short_description" name="task" target_table="sys_dictionary">ca82c15b413132107f44283b614619aa</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_dictionary</target_table><target_type>5</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1421272182</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>cfba02f859c443107f44d433292b88bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4cf1441b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>1923d9ddd1d22110f877c76675ff5b9d</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>3964827054c44310ceb294b81e84a73e</update_guid>
+<update_guid_history>3964827054c44310ceb294b81e84a73e:-1421272182</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Security Incident Response">82878663ff123100158bffffffffff67</application>
+<category>customer</category>
+<comments/>
+<name>sys_restricted_caller_access_e173c6fc598443107f44d433292b8890</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access"><sys_restricted_caller_access action="INSERT_OR_UPDATE"><description/><operation>read</operation><rca_type>real_rca</rca_type><source>c4cace15fb6c52101e71f67465efdc45</source><source_scope display_value="Now Assist for Security Incident Response (SIR)">45d99819ce6902101482862f40b29077</source_scope><source_table>sys_script_include</source_table><source_type>2</source_type><status>2</status><sys_class_name>sys_restricted_caller_access</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:05</sys_created_on><sys_id>e173c6fc598443107f44d433292b8890</sys_id><sys_mod_count>0</sys_mod_count><sys_name>45d99819ce6902101482862f40b29077</sys_name><sys_package display_value="Security Incident Response" source="sn_si">82878663ff123100158bffffffffff67</sys_package><sys_policy/><sys_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</sys_scope><sys_update_name>sys_restricted_caller_access_e173c6fc598443107f44d433292b8890</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:05</sys_updated_on><target name="sn_si_incident" target_table="sys_db_object">e3dccb35609e72107f440c274c592e91</target><target_scope display_value="Security Incident Response">82878663ff123100158bffffffffff67</target_scope><target_table>sys_db_object</target_table><target_type>1</target_type></sys_restricted_caller_access></record_update>]]></payload>
+<payload_hash>-1060214217</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>cfba0e3c59c443107f44d433292b883e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced7d3a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>45d99819ce6902101482862f40b29077</target_name>
+<type>Restricted Caller Access Privilege</type>
+<update_domain>global</update_domain>
+<update_guid>2573c6fc2d844310b0b3d00b12d3fa91</update_guid>
+<update_guid_history>2573c6fc2d844310b0b3d00b12d3fa91:-1060214217</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_service_plan_ca738efc598443107f44d433292b88f6</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_service_plan"><one_api_service_plan action="INSERT_OR_UPDATE"><active>true</active><input_processor/><name>___$y$t3m_bu1163r___-98825dc9438892105898347499b8f2b6-default</name><output_processor display_value="OneExtendOutputProcessor">250bd34353111110c271ddeeff7b12da</output_processor><sys_class_name>one_api_service_plan</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-02 06:42:07</sys_created_on><sys_id>ca738efc598443107f44d433292b88f6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>___$y$t3m_bu1163r___-98825dc9438892105898347499b8f2b6-default</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>one_api_service_plan_ca738efc598443107f44d433292b88f6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:42:07</sys_updated_on><timeout_ms>60000</timeout_ms></one_api_service_plan></record_update>]]></payload>
+<payload_hash>-556229493</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>f2ba02f859c443107f44d433292b88b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced857e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>___$y$t3m_bu1163r___-98825dc9438892105898347499b8f2b6-default</target_name>
+<type>One API Service Plan</type>
+<update_domain>global</update_domain>
+<update_guid>0673cefc1e844310ecf7e89a05abad11</update_guid>
+<update_guid_history>0673cefc1e844310ecf7e89a05abad11:-556229493</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>one_api_feature_provider_b5738efc598443107f44d433292b88f3</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="one_api_feature_provider"&gt;&lt;one_api_feature_provider action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;feature display_value="98825dc9438892105898347499b8f2b6"&gt;35738efc598443107f44d433292b88f0&lt;/feature&gt;&lt;feature_service display_value="OneExtendGenericProvider"&gt;5233278353111110c271ddeeff7b129b&lt;/feature_service&gt;&lt;feature_service_factory&gt;&lt;![CDATA[(function() { return new global.OneExtendGenericProvider(); })()]]&gt;&lt;/feature_service_factory&gt;&lt;name&gt;Post incident analysis provider&lt;/name&gt;&lt;short_description&gt;Auto Generated &lt;/short_description&gt;&lt;sys_class_name&gt;one_api_feature_provider&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-02 06:42:07&lt;/sys_created_on&gt;&lt;sys_id&gt;b5738efc598443107f44d433292b88f3&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Post incident analysis provider&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;one_api_feature_provider_b5738efc598443107f44d433292b88f3&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-02 06:42:07&lt;/sys_updated_on&gt;&lt;type&gt;FDIH Subflow&lt;/type&gt;&lt;type_document display_value="Now LLM Integration"&gt;936e514a53b3b110f028ddeeff7b128c&lt;/type_document&gt;&lt;/one_api_feature_provider&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1159185051</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>f6ba02f859c443107f44d433292b88b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ced853e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>Post incident analysis provider</target_name>
+<type>One API Feature Provider</type>
+<update_domain>global</update_domain>
+<update_guid>c6738efc9e8443105db1df004c8816f5</update_guid>
+<update_guid_history>c6738efc9e8443105db1df004c8816f5:1159185051</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Now Assist Admin Console">7c395aaa53003110453cddeeff7b123c</application>
+<category>customer</category>
+<comments/>
+<name>sn_nowassist_settings_0e164ddfe4e03910f8777f9b119564ea</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_settings"><sn_nowassist_settings action="INSERT_OR_UPDATE"><active>true</active><name>Now Assist General Settings</name><sys_class_name>sn_nowassist_settings</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2023-08-14 12:14:40</sys_created_on><sys_domain>global</sys_domain><sys_id>0e164ddfe4e03910f8777f9b119564ea</sys_id><sys_mod_count>4</sys_mod_count><sys_name>Now Assist General Settings</sys_name><sys_overrides/><sys_package display_value="Now Assist Admin Console" source="sn_nowassist_admin">7c395aaa53003110453cddeeff7b123c</sys_package><sys_policy/><sys_scope display_value="Now Assist Admin Console">7c395aaa53003110453cddeeff7b123c</sys_scope><sys_update_name>sn_nowassist_settings_0e164ddfe4e03910f8777f9b119564ea</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:36:27</sys_updated_on><type>general</type><variable/></sn_nowassist_settings><sys_variable_value action="delete_multiple" query="document_key=0e164ddfe4e03910f8777f9b119564ea"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sn_nowassist_settings</document><document_key>0e164ddfe4e03910f8777f9b119564ea</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2023-08-23 09:58:09</sys_created_on><sys_id>293d7202437431101cb092621ab8f2c4</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-02 06:36:27</sys_updated_on><value>1</value><variable display_value="Now Assist Enabled">13968913e4243910f8777f9b1195643c</variable></sys_variable_value></record_update>]]></payload>
+<payload_hash>-1466994796</payload_hash>
+<remote_update_set display_value="SIR">32ba02f859c443107f44d433292b88b6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-04-02 07:13:52</sys_created_on>
+<sys_id>feba02f859c443107f44d433292b88b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19d4ce853780000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-04-02 07:13:52</sys_updated_on>
+<table/>
+<target_name>Now Assist General Settings</target_name>
+<type>Now Assist Settings</type>
+<update_domain>global</update_domain>
+<update_guid>fa228a7ce9844310e86e0ad6a24c29d4</update_guid>
+<update_guid_history>fa228a7ce9844310e86e0ad6a24c29d4:-1466994796,b222467c4d8443108e3e0e2646157bdd:174094068</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
